@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 142">
+        <defs>
+          <linearGradient id="steel" x1="0" x2="1" y1="0" y2="1">
+            <stop stop-color="#fff" />
+            <stop offset="1" stop-color="#85a9ce" />
+          </linearGradient>
+          <linearGradient id="case" x1="0" x2="0" y1="0" y2="1">
+            <stop stop-color="#ff9145" />
+            <stop offset="1" stop-color="#ff541a" />
+          </linearGradient>
+        </defs>
+        <ellipse cx="96" cy="124" rx="70" ry="10" fill="#07152d" opacity=".09" />
+        <path d="M19 67 55 51l100 1 5 51-46 21-87-12Z" fill="#b83710" />
+        <path d="m19 67 42-11 87 3-37 21Z" fill="#842911" />
+        <g transform="rotate(-22 54 63)">
+          <path d="M43 77V44a19 19 0 0 1 1-34v17l9 6 9-6V10a19 19 0 0 1 1 34v36Z" fill="url(#steel)" />
+          <rect x="50" y="45" width="6" height="31" rx="3" fill="#7493b5" />
+        </g>
+        <g transform="rotate(15 95 70)">
+          <rect x="82" y="8" width="22" height="81" rx="3" fill="#ffcb4b" />
+          <path
+            d="M82 16h12m-12 7h7m-7 7h12m-12 7h7m-7 7h12m-12 7h7m-7 7h12"
+            stroke="#895128"
+            stroke-width="2"
+          />
+        </g>
+        <g transform="rotate(32 126 65)">
+          <rect x="121" y="7" width="8" height="67" rx="3" fill="url(#steel)" />
+          <rect x="114" y="34" width="22" height="48" rx="9" fill="#427fb7" />
+          <path d="M125 44v30" stroke="#163a6b" stroke-width="5" stroke-linecap="round" />
+        </g>
+        <path d="M54 79V53q0-8 8-7l40 5q7 1 7 8v21" fill="none" stroke="#08182e" stroke-width="12" />
+        <path d="M54 69V53q0-8 8-7l40 5q7 1 7 8v12" fill="none" stroke="#55769c" stroke-width="6" />
+        <path d="m18 67 97 9 48-18-3 51-45 21-88-13q-5-1-5-5Z" fill="url(#case)" />
+        <path d="m115 76 48-18-3 51-45 21Z" fill="#c74212" />
+        <path d="m18 67 97 9 48-18" stroke="#ffb366" stroke-width="4" stroke-linejoin="round" fill="none" />
+        <path d="m20 87 95 10 47-20" stroke="#8b300e" stroke-width="3" fill="none" />
+        <path d="m34 97 66 8v9l-66-8Z" fill="#df4815" />
+        <path d="m126 102 24-11v8l-24 11Z" fill="#922a0e" />
+        <g transform="skewY(6)">
+          <rect x="34" y="78" width="14" height="19" rx="3" fill="#192c48" />
+          <rect x="84" y="78" width="14" height="19" rx="3" fill="#192c48" />
+          <path d="M37 88h8m42 0h8" stroke="white" stroke-width="4" />
+        </g>
+</svg>
