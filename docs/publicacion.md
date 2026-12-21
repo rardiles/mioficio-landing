@@ -1,6 +1,6 @@
 # Publicar la portada con GitHub Pages y Cloudflare DNS
 
-La portada del piloto y la demo usan archivos estáticos. GitHub Pages sirve los archivos y emite el certificado. Cloudflare administra el DNS. El registrador mantiene la inscripción y delega la zona. Este procedimiento supone un dominio .cl nuevo y el repositorio de proyecto `rardiles/mioficio-landing`.
+La portada del piloto usa archivos estáticos. GitHub Pages sirve los archivos y emite el certificado. Cloudflare administra el DNS. El registrador mantiene la inscripción y delega la zona. Este procedimiento supone un dominio .cl nuevo y el repositorio de proyecto `rardiles/mioficio-landing`.
 
 Mantener la aplicación comercial, el inicio de sesión, los pagos y los datos reales en infraestructura aparte. Antes de cambiar la finalidad del sitio revisar los [límites de uso de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), que excluyen el uso como alojamiento gratuito para operar un negocio, facilitar transacciones comerciales o prestar un SaaS comercial.
 
@@ -36,7 +36,7 @@ El destino de `www` no incluye protocolo ni ruta del repositorio. Revisar los A,
 ## 4. Confirmar HTTPS
 
 - Esperar a que Pages valide el DNS y emita el certificado. Activar **Enforce HTTPS** cuando esté disponible. Los cambios DNS y la opción HTTPS pueden tardar hasta 24 horas cada uno.
-- Confirmar que la raíz sirve la portada, `www` redirige al dominio raíz y `/demo/` funciona. Verificar el certificado y los recursos en móvil.
+- Confirmar que la raíz sirve la portada, `www` redirige al dominio raíz y que las antiguas rutas `/demo/` y `/demo/index.html` devuelven HTTP 404. Si hay una caché intermedia activa, comprobar que ya no sirva la versión anterior. Verificar el certificado y los recursos en móvil.
 - Tras confirmar la URL definitiva, ajustar la URL canónica, `og:url` y la URL absoluta de `og:image` en un PR. Comprobar el enlace compartido.
 - Si se retira la portada, quitar primero los registros web que apuntan a Pages antes de desvincular el dominio o desactivar el servicio.
 
