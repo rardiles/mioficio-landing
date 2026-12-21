@@ -1,6 +1,6 @@
 # Mi Oficio
 
-Portada para el piloto de Mi Oficio en Chile. HTML, CSS y JavaScript estáticos. Usa rutas relativas, sin instalación, analítica, llamadas a la API ni almacenamiento de formularios.
+**Cada pega, cuentas claras.** Portada para el piloto de Mi Oficio en Chile. HTML, CSS y JavaScript estáticos. Usa rutas relativas, sin instalación, analítica, llamadas a la API ni almacenamiento de formularios.
 
 ![Portada de Mi Oficio](assets/portada.jpg)
 
@@ -10,8 +10,10 @@ Ejecuta `python3 -m http.server 3000 --bind 127.0.0.1` desde la raíz y abre [la
 
 - `index.html` contiene el recorrido, la invitación al piloto, la sección de tiendas y las preguntas frecuentes. `styles.css` incluye la adaptación móvil y la preferencia de movimiento reducido.
 - `landing.js` controla el menú, las cuatro funciones de ejemplo y el mensaje para participar.
-- `demo/index.html` es una copia autónoma de la demo de Mi Oficio, revisión 9c2a471, con un enlace de vuelta en el logotipo, favicon y aviso de datos ficticios. Los cambios se pierden al recargar. Reiniciar restablece las pantallas. La demo permite copiar un presupuesto y no procesa pagos ni envía mensajes.
+- `demo/index.html` adapta la demo de Mi Oficio de la revisión 9c2a471. Usa los recursos de marca de `../assets/` y permite volver a la portada desde el logotipo. Mantener ambas carpetas juntas. Los cambios se pierden al recargar. Reiniciar restablece las pantallas. La demo permite copiar un presupuesto y no procesa pagos ni envía mensajes.
 - `assets/` reúne seis capturas WebP de la demo, los dibujos del producto, la imagen social de 1200 × 630 y recursos locales con sus licencias de [Manrope](assets/Manrope.txt) y [Lucide](assets/Lucide.txt).
+
+La identidad del bolsillo de trabajo reúne libreta y lápiz. La marca usa tinta (#102F31), petróleo (#005C55), lima (#CEF763), menta (#DDF4EB) y papel (#FAF9F2). Usar la versión principal en fondos claros y la inversa sobre el bolsillo.
 
 Se tomó como referencia la estructura de la landing de Somos Apoderados en su revisión 3cc4a8a. Mantener separados los contactos, dominios, datos e invitaciones de ambos productos. Al actualizar la demo, usar solo la maqueta con información ficticia. Renovar capturas y textos alternativos si cambian las pantallas.
 
@@ -23,7 +25,7 @@ Para recibir solicitudes por correo, configura la dirección pública confirmada
 
 ## Publicación y tiendas
 
-La portada puede servirse desde una subruta. Al confirmar el dominio de producción, configurar HTTPS, URL canónica, `og:url` y URL absoluta de `og:image`. Validar la tarjeta al compartir. El repositorio no fija dominio ni automatiza el despliegue.
+Para habilitar el sitio sigue la [guía de GitHub Pages y Cloudflare DNS](docs/publicacion.md). La portada puede servirse desde una subruta. Al confirmar el dominio de producción, configurar HTTPS, URL canónica, `og:url` y URL absoluta de `og:image`. Validar la tarjeta al compartir. El repositorio no fija dominio ni automatiza el despliegue.
 
 Google Play y App Store se anuncian como próximas. Cuando se publique cada versión, sustituir únicamente su aviso en `#tiendas` por el enlace oficial verificado. Ajustar el texto y las preguntas frecuentes, comprobar en un dispositivo y mantener la otra tienda pendiente mientras corresponda.
 

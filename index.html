@@ -8,8 +8,8 @@
       name="description"
       content="Organiza tus trabajos, prepara cotizaciones y revisa cuánto te deben y cuánto te quedó. Prueba la demo de Mi Oficio para independientes en Chile."
     />
-    <meta name="theme-color" content="#fff9f3" />
-    <meta property="og:title" content="Mi Oficio · Tus pegas, tus cuentas, todo al día." />
+    <meta name="theme-color" content="#faf9f2" />
+    <meta property="og:title" content="Mi Oficio · Cada pega, cuentas claras." />
     <meta
       property="og:description"
       content="Prueba la demo para trabajadores independientes en Chile. Lleva tus trabajos, agenda y cobros desde el celular."
@@ -19,7 +19,11 @@
     <meta property="og:image" content="assets/portada.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Mi Oficio. Inicio y finanzas con datos de ejemplo." />
+    <meta
+      property="og:image:alt"
+      content="Mi Oficio. Un celular en el bolsillo de trabajo muestra la caja del mes."
+    />
+    <link rel="apple-touch-icon" href="assets/icono-512.png" />
     <link rel="icon" href="assets/icono.svg" />
     <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="styles.css" />
@@ -30,8 +34,8 @@
     <header>
       <div class="wrap bar">
         <a href="#inicio" class="brand"
-          ><img src="assets/icono.svg" alt="" width="42" height="42" />Mi Oficio</a
-        >
+          ><img src="assets/mioficio-color.svg" alt="Mi Oficio" width="161"
+        /></a>
         <button
           type="button"
           id="menu"
@@ -54,18 +58,13 @@
     </header>
     <main id="contenido">
       <section class="hero">
-        <div class="wrap split">
+        <div class="split">
           <div class="lead">
             <a class="tag" href="#piloto"><i></i> Piloto en preparación</a>
-            <h1>
-              Tus pegas,<br />tus cuentas,<br /><em
-                >todo al día.<svg aria-hidden="true" viewBox="0 0 320 15">
-                  <path d="M3 11Q141 -10 311 8Q325 10 315 14Q177 4 5 15Q-2 15 3 11" /></svg
-              ></em>
-            </h1>
+            <h1>Cada pega, <em>cuentas claras.</em></h1>
             <p>
-              Cotiza, organiza tus trabajos y mira cuánto te deben y cuánto te quedó. Todo desde tu
-              celular.
+              Cotiza, organiza tus visitas y anota cada abono. Mira cuánto te deben y cuánto te quedó en
+              cada trabajo.
             </p>
             <div class="actions">
               <a class="button" href="demo/"
@@ -77,49 +76,22 @@
               ></a>
             </div>
           </div>
-          <div class="scene" aria-hidden="true">
-            <svg class="decor" viewBox="0 0 600 580">
-              <defs>
-                <linearGradient id="bg" x2="1" y2="1">
-                  <stop stop-color="#ffe4c6" />
-                  <stop offset="1" stop-color="#ffc192" />
-                </linearGradient>
-                <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
-                  <circle cx="3" cy="3" r="1.9" fill="#ff894c" />
-                </pattern>
-              </defs>
-              <path
-                d="M74 205Q162 34 346 56C567 84 611 340 509 453C401 573 197 559 95 468Q-10 380 74 205"
-                fill="url(#bg)"
-              />
-              <path d="M48 126h92v98H48zM493 355h83v96h-83z" fill="url(#grid)" opacity=".76" />
-              <g fill="none" stroke-linecap="round" stroke="#ff6724">
-                <path
-                  d="M60 380C-100 314 361 272 531 127C595 70 532 62 544 105Q552 132 582 67"
-                  stroke-width="2.6"
-                  stroke-dasharray="6 8"
-                />
-                <path d="M571 76l13-15 4 20" stroke-width="3" />
-                <path d="M48 83l26 11M60 51l20 22M90 39l6 19" stroke-width="8" />
-              </g>
-              <path
-                d="M538 193q2 20 20 22-18 1-20 22-3-21-20-22 17-2 20-22M50 241q2 13 13 16-12 2-13 16-3-14-14-16 11-2 14-16"
-                fill="#fe762d"
-              />
-            </svg>
-            <div class="phone back">
-              <img alt="" src="assets/finance.webp" width="780" height="1692" />
+          <div class="cloth" aria-hidden="true">
+            <div class="weave"></div>
+            <div class="seam"></div>
+            <div class="kit">
+              <div class="pencil"><i></i></div>
+              <div class="device"><img src="assets/home.webp" alt="" fetchpriority="high" /></div>
+              <div class="fabric-tag"><b>MO</b></div>
+              <div class="pocket">
+                <div class="patch"><img src="assets/mioficio-inverso.svg" alt="" /></div>
+                <svg viewBox="0 0 390 260" preserveAspectRatio="none">
+                  <path
+                    d="M10 5V180Q10 194 24 198L181 248Q195 252 209 248L366 198Q380 194 380 180V5M4 5V180Q4 199 21 204L178 254Q195 259 212 254L369 204Q386 199 386 180V5"
+                  />
+                </svg>
+              </div>
             </div>
-            <div class="phone front">
-              <img alt="" src="assets/home.webp" width="780" height="1692" fetchpriority="high" />
-            </div>
-            <div class="notice">
-              <span
-                ><svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#check" /></svg
-              ></span>
-              <div>Abono registrado<b>+$150.000</b></div>
-            </div>
-            <img class="toolbox" src="assets/herramientas.svg" width="180" height="142" alt="" />
           </div>
         </div>
       </section>
@@ -211,7 +183,7 @@
                 Estamos preparando un piloto con personas que cotizan, hacen visitas y cobran sus propios
                 trabajos. Queremos saber qué te cuesta más ordenar en el día a día.
               </p>
-              <a href="demo/" class="button orange"
+              <a href="demo/" class="button accent"
                 >Probar con datos de ejemplo
                 <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#arrow-up-right" /></svg
               ></a>
@@ -330,7 +302,7 @@
     </main>
     <footer class="wrap">
       <a href="#inicio" class="brand"
-        ><img src="assets/icono.svg" width="34" height="34" alt="" />Mi Oficio</a
+        ><img src="assets/mioficio-color.svg" alt="Mi Oficio" width="161" /></a
       ><a href="#piloto">Piloto</a><a href="#tiendas">Tiendas</a
       ><a href="demo/"
         >Probar la demo
