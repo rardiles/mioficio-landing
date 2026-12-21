@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mi Oficio · Trabajos, cotizaciones y cobros al día</title>
+    <meta
+      name="description"
+      content="Organiza tus trabajos, prepara cotizaciones y revisa cuánto te deben y cuánto te quedó. Prueba la demo de Mi Oficio para independientes en Chile."
+    />
+    <meta name="theme-color" content="#faf9f2" />
+    <meta property="og:title" content="Mi Oficio · Cada pega, cuentas claras." />
+    <meta
+      property="og:description"
+      content="Prueba la demo para trabajadores independientes en Chile. Lleva tus trabajos, agenda y cobros desde el celular."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:image" content="assets/portada.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Mi Oficio. Un celular en el bolsillo de trabajo muestra la caja del mes."
+    />
+    <link rel="apple-touch-icon" href="assets/icono-512.png" />
+    <link rel="icon" href="assets/icono.svg" />
+    <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="landing.js" defer></script>
+  </head>
+  <body id="inicio">
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header>
+      <div class="wrap bar">
+        <a href="#inicio" class="brand"
+          ><img src="assets/mioficio-color.svg" alt="Mi Oficio" width="161"
+        /></a>
+        <button
+          type="button"
+          id="menu"
+          aria-label="Menú de navegación"
+          aria-expanded="false"
+          aria-controls="links"
+        >
+          <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#menu" /></svg>
+          <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#x" /></svg>
+        </button>
+        <nav id="links" aria-label="Principal">
+          <a href="#funciones">Funciones</a><a href="#como">Cómo funciona</a
+          ><a href="#preguntas">Preguntas frecuentes</a>
+        </nav>
+        <a href="#piloto" class="button compact"
+          >Quiero participar
+          <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#arrow-right" /></svg
+        ></a>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="hero">
+        <div class="split">
+          <div class="lead">
+            <a class="tag" href="#piloto"><i></i> Piloto en preparación</a>
+            <h1>Cada pega, <em>cuentas claras.</em></h1>
+            <p>
+              Cotiza, organiza tus visitas y anota cada abono. Mira cuánto te deben y cuánto te quedó en
+              cada trabajo.
+            </p>
+            <div class="actions">
+              <a class="button" href="demo/"
+                ><svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#circle-play" /></svg>
+                Probar la demo</a
+              ><a class="text" href="#como"
+                >Ver cómo funciona
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#arrow-right" /></svg
+              ></a>
+            </div>
+          </div>
+          <div class="cloth" aria-hidden="true">
+            <div class="weave"></div>
+            <div class="seam"></div>
+            <div class="kit">
+              <div class="pencil"><i></i></div>
+              <div class="device"><img src="assets/home.webp" alt="" fetchpriority="high" /></div>
+              <div class="fabric-tag"><b>MO</b></div>
+              <div class="pocket">
+                <div class="patch"><img src="assets/mioficio-inverso.svg" alt="" /></div>
+                <svg viewBox="0 0 390 260" preserveAspectRatio="none">
+                  <path
+                    d="M10 5V180Q10 194 24 198L181 248Q195 252 209 248L366 198Q380 194 380 180V5M4 5V180Q4 199 21 204L178 254Q195 259 212 254L369 204Q386 199 386 180V5"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="funciones" class="wrap benefits" aria-label="Funciones de Mi Oficio">
+        <article>
+          <span
+            ><svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#receipt-text" /></svg
+          ></span>
+          <div>
+            <h2>Cotiza en minutos</h2>
+            <p>Arma el presupuesto y comparte el detalle con tu cliente.</p>
+          </div>
+        </article>
+        <article>
+          <span
+            ><svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#calendar-days" /></svg
+          ></span>
+          <div>
+            <h2>Ordena tus visitas</h2>
+            <p>Revisa a quién visitas hoy, a qué hora y en qué comuna.</p>
+          </div>
+        </article>
+        <article>
+          <span
+            ><svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#wallet" /></svg
+          ></span>
+          <div>
+            <h2>Cobra lo pendiente</h2>
+            <p>Anota cada abono y revisa cuánto falta por cobrar en cada pega.</p>
+          </div>
+        </article>
+      </section>
+      <section id="como" class="section soft">
+        <div class="wrap walkthrough">
+          <div class="story">
+            <p class="label">Cómo funciona</p>
+            <h2>De la cotización al último pago.</h2>
+            <p>Elige una función para ver cómo se usa con datos de ejemplo.</p>
+            <div class="options" role="group" aria-label="Pantallas de la aplicación">
+              <button aria-pressed="true" data-view="quote">
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#receipt-text" /></svg>
+                Cotizaciones
+              </button>
+              <button aria-pressed="false" data-view="jobs">
+                <svg class="icon" aria-hidden="true">
+                  <use href="assets/iconos.svg#briefcase-business" />
+                </svg>
+                Trabajos
+              </button>
+              <button aria-pressed="false" data-view="calendar">
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#calendar-days" /></svg>
+                Agenda
+              </button>
+              <button aria-pressed="false" data-view="detail">
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#banknote" /></svg>
+                Abonos y gastos
+              </button>
+            </div>
+            <p id="caption" aria-live="polite">
+              Para cambiar una grifería, Carlos cotiza $95.000. Copia el presupuesto y lo comparte por
+              WhatsApp. Su clienta no necesita instalar la app.
+            </p>
+            <a class="text" href="demo/"
+              >Explorar la demo
+              <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#arrow-right" /></svg
+            ></a>
+          </div>
+          <div class="display">
+            <div class="phone">
+              <img
+                id="screen"
+                src="assets/quote.webp"
+                width="780"
+                height="1692"
+                loading="lazy"
+                alt="Presupuesto de cambio de grifería por $95.000"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="piloto" class="section">
+        <div class="wrap">
+          <div class="invite">
+            <div>
+              <p class="label">Piloto en Chile</p>
+              <h2>¿Trabajas por tu cuenta?</h2>
+              <p>
+                Estamos preparando un piloto con personas que cotizan, hacen visitas y cobran sus propios
+                trabajos. Queremos saber qué te cuesta más ordenar en el día a día.
+              </p>
+              <a href="demo/" class="button accent"
+                >Probar con datos de ejemplo
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#arrow-up-right" /></svg
+              ></a>
+            </div>
+            <div class="request" data-email="">
+              <h3>Me interesa el piloto</h3>
+              <p id="hint">Prepara un mensaje y envíaselo a quien te invitó. Copiarlo no te inscribe.</p>
+              <label for="job">¿Cuál es tu oficio?</label>
+              <input
+                id="job"
+                aria-describedby="hint"
+                maxlength="60"
+                placeholder="Ej. Electricista"
+                autocomplete="off"
+              />
+              <button type="button" id="apply" class="button">
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#copy" /></svg> Copiar
+                solicitud
+              </button>
+              <textarea readonly hidden aria-label="Solicitud lista para copiar"></textarea>
+              <p class="feedback" role="status"></p>
+            </div>
+          </div>
+          <section id="tiendas">
+            <img src="assets/icono.svg" alt="" width="62" height="62" loading="lazy" />
+            <div>
+              <h3>Próximamente en tu celular</h3>
+              <p>Planeamos llegar a Android y iPhone. Hoy puedes probar la demo en tu navegador.</p>
+            </div>
+            <ul class="stores">
+              <li>
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <path d="M2 30a18 18 0 0 1 36 0Z" />
+                  <path
+                    d="m8 7 5 9m19-9-5 9"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                  <g fill="white">
+                    <circle cx="12" cy="23" r="1.7" />
+                    <circle cx="28" cy="23" r="1.7" />
+                  </g>
+                </svg>
+                <span>Google Play <small>Próximamente</small></span>
+              </li>
+              <li>
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <path
+                    d="M27 2c0 5-3 9-8 9 0-4 3-8 8-9Zm6 12q-3 2-4 5c-1 4 1 8 6 10-2 4-5 9-9 9-2 0-4-2-7-2s-5 2-7 2C6 37-1 21 6 14c4-5 9-3 13-1 4-2 10-4 14 1Z"
+                  />
+                </svg>
+                <span>App Store <small>Próximamente</small></span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </section>
+      <section id="preguntas" class="section soft">
+        <div class="wrap faq">
+          <h2>Preguntas frecuentes</h2>
+          <div>
+            <details>
+              <summary>
+                ¿Puedo probar Mi Oficio sin registrarme?
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#plus" /></svg>
+              </summary>
+              <p>
+                Sí. <a href="demo/">Abre la demo</a> y prueba con datos ficticios. Los cambios se pierden
+                al recargar. Evita ingresar información real de tus clientes.
+              </p>
+            </details>
+            <details>
+              <summary>
+                ¿La demo tiene costo?
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#plus" /></svg>
+              </summary>
+              <p>
+                La demo es gratuita y no pide tarjeta. El piloto está en preparación. Antes de participar
+                conocerás las condiciones y cualquier costo.
+              </p>
+            </details>
+            <details>
+              <summary>
+                ¿La app cobra a mis clientes?
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#plus" /></svg>
+              </summary>
+              <p>
+                El pago se acuerda por fuera de la aplicación. En la demo puedes registrar cuánto
+                recibiste y ver el saldo pendiente. Ninguna acción mueve dinero.
+              </p>
+            </details>
+            <details>
+              <summary>
+                ¿Qué significa la caja de un trabajo?
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#plus" /></svg>
+              </summary>
+              <p>
+                Es lo cobrado menos lo gastado. Si recibes $150.000 y gastas $140.000, quedan $10.000 en
+                caja. Si cotizaste $350.000 y el cliente aceptó, aún te debe $200.000.
+              </p>
+            </details>
+            <details>
+              <summary>
+                ¿Cuándo estará en las tiendas?
+                <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#plus" /></svg>
+              </summary>
+              <p>
+                Todavía no hay fecha confirmada. Cuando estén publicadas las versiones para Android y
+                iPhone, aquí encontrarás sus enlaces oficiales.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="#inicio" class="brand"
+        ><img src="assets/mioficio-color.svg" alt="Mi Oficio" width="161" /></a
+      ><a href="#piloto">Piloto</a><a href="#tiendas">Tiendas</a
+      ><a href="demo/"
+        >Probar la demo
+        <svg class="icon" aria-hidden="true"><use href="assets/iconos.svg#arrow-up-right" /></svg
+      ></a>
+    </footer>
+  </body>
+</html>
