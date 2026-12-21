@@ -442,6 +442,12 @@ textarea {
 .request .feedback {
   color: #087354;
 }
+.request a {
+  color: var(--petrol);
+  text-decoration: underline;
+  width: auto;
+  margin-top: 0;
+}
 #tiendas,
 .stores,
 .stores li {

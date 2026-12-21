@@ -46,9 +46,16 @@ for (const button of options) {
 
 const email = document.querySelector(".request").dataset.email.trim();
 const apply = document.querySelector("#apply");
+const hint = document.querySelector("#hint");
 if (email) {
-  document.querySelector("#hint").textContent =
-    "Prepara tu solicitud y envíala desde tu correo. Te contactaremos para contarte los detalles.";
+  const contact = document.createElement("a");
+  contact.href = "mailto:" + email + "?subject=Piloto%20de%20Mi%20Oficio";
+  contact.textContent = email;
+  hint.replaceChildren(
+    "Prepara tu solicitud y envíala a ",
+    contact,
+    ". Te contactaremos para contarte los detalles. Preparar el correo no te inscribe.",
+  );
   apply.querySelector("use").setAttribute("href", "assets/iconos.svg#mail");
   apply.lastChild.textContent = " Preparar correo";
 }
@@ -68,7 +75,15 @@ apply.addEventListener("click", async () => {
   if (email) {
     window.location.href =
       "mailto:" + email + "?subject=Piloto%20de%20Mi%20Oficio&body=" + encodeURIComponent(body);
-    feedback.textContent = "Si tu correo no se abre, escribe a " + email + ".";
+    feedback.replaceChildren("Si tu correo no se abre, escribe a ");
+    const contact = document.createElement("a");
+    contact.href = "mailto:" + email + "?subject=Piloto%20de%20Mi%20Oficio";
+    contact.textContent = email;
+    feedback.append(contact, ".");
+    feedback.scrollIntoView({
+      block: "nearest",
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    });
     return;
   }
   try {

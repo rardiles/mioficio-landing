@@ -18,9 +18,9 @@ Se tomó como referencia la estructura de la landing de Somos Apoderados en su r
 
 ## Preparar el piloto
 
-El piloto está en preparación. Hoy la persona puede indicar su oficio y copiar un mensaje para responder a quien la invitó. Si el navegador bloquea el portapapeles aparece el texto seleccionable. No hay registro, lista de espera ni envío automático.
+El piloto está en preparación. La persona indica su oficio y prepara un correo dirigido a `mioficiocl@gmail.com`. El botón abre un borrador mediante `mailto` y el contacto queda visible por si no se abre el cliente de correo. El envío lo confirma la persona. No hay registro, lista de espera ni envío automático.
 
-Para recibir solicitudes por correo, configura la dirección pública confirmada en `data-email` del bloque `.request` de `index.html`. Si tiene valor, el botón prepara un borrador mediante `mailto` y muestra el contacto por si no se abre el cliente de correo. El envío lo confirma la persona. Antes de convocar públicamente, definir quién responde, condiciones, tratamiento de datos y disponibilidad. No solicitar datos de clientes en la portada.
+La dirección pública está en `data-email` del bloque `.request` de `index.html`. Si se deja vacía, la portada vuelve a copiar un mensaje para quien invitó a la persona. Antes de convocar públicamente, definir quién responde, condiciones, tratamiento de datos y disponibilidad. No solicitar datos de clientes en la portada.
 
 ## Publicación y tiendas
 
@@ -33,5 +33,5 @@ Google Play y App Store se anuncian como próximas. Cuando se publique cada vers
 1. Ejecutar `node --check landing.js` y `git diff --check`. Comprobar en móvil y escritorio que no hay desbordamiento ni recursos rotos.
 2. Recorrer el menú con teclado, cerrarlo con Escape y comprobar los enlaces internos bajo la cabecera. Probar las cuatro funciones y verificar que solo una está seleccionada.
 3. Comprobar que `/demo/` y `/demo/index.html` devuelven HTTP 404 y que los enlaces de la portada llevan a secciones existentes.
-4. Probar la solicitud con y sin permisos de portapapeles. Si hay correo configurado, comprobar el borrador sin enviarlo.
+4. Probar la solicitud del piloto: indicar un oficio, preparar el borrador dirigido a `mioficiocl@gmail.com` y no enviarlo. Comprobar que el contacto aparece si el cliente de correo no se abre. Si `data-email` queda vacío, probar también la copia con y sin permisos de portapapeles.
 5. Revisar los cinco desplegables, la navegación con teclado, contraste, movimiento reducido y los dos avisos de tiendas. Repetir las pruebas automáticas de accesibilidad tras cambiar la portada.
